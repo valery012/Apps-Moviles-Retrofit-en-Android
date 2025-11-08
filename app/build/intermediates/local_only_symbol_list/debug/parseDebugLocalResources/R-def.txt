@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+color accent_orange
+color background_light
+color black
+color card_background
+color divider
+color primary_blue
+color primary_dark
+color purple_500
+color purple_700
+color sprite_bg
+color teal_200
+color text_primary
+color text_secondary
+color white
+drawable sprite_background
+id btnNext
+id btnPrev
+id cardPokemon
+id controls
+id ivSprite
+id progressBar
+id tvHeight
+id tvId
+id tvName
+layout activity_main
+string app_name
+style Theme.PokedexRetrofitApp

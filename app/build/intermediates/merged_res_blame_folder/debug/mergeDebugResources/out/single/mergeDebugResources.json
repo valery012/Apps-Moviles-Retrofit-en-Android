@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.tuusuario.pokedexretrofit.app-debug-38:/layout_activity_main.xml.flat",
+        "source": "com.tuusuario.pokedexretrofit.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.tuusuario.pokedexretrofit.app-debug-38:/drawable_sprite_background.xml.flat",
+        "source": "com.tuusuario.pokedexretrofit.app-main-40:/drawable/sprite_background.xml"
+    }
+]
