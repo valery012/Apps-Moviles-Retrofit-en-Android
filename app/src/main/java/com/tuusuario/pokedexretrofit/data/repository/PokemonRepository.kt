@@ -10,6 +10,8 @@ class PokemonRepository(
     suspend fun fetchPokemon(id: Int): PokemonDetail {
         return api.getPokemonById(id)
     }
+
+    //comentario
 }
 
 
